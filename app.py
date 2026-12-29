@@ -18,8 +18,6 @@ DB=Path(__file__).parent/"carboniq.db"
 EF_E, EF_D = 0.82, 2.68  # Illustrative demo factors only
 
 st.markdown("""
-
-st.markdown("""
 <style>
 /* Main application */
 .stApp {
