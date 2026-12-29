@@ -19,134 +19,65 @@ EF_E, EF_D = 0.82, 2.68  # Illustrative demo factors only
 
 st.markdown("""
 <style>
-/* Main application */
 .stApp {
-    background-color: #f5f8f5;
-    color: #26332b;
-    color-scheme: light;
+    background-color: #F7F7F2;
+    color: #171717;
 }
 
-/* Main headings */
 h1, h2, h3, h4 {
-    color: #176b45 !important;
+    color: #596B35 !important;
     font-weight: 700 !important;
 }
 
-/* Main page text */
-.stApp p,
-.stApp li,
-.stApp label,
-.stApp .stMarkdown {
-    color: #26332b;
+[data-testid="stSidebar"] {
+    background-color: #171717 !important;
 }
 
-/* Streamlit widget labels */
-div[data-testid="stWidgetLabel"] p,
-div[data-testid="stWidgetLabel"] label,
-.stTextInput label,
-.stNumberInput label,
-.stSelectbox label,
-.stDateInput label {
-    color: #26332b !important;
-    font-weight: 600 !important;
+[data-testid="stSidebar"] * {
+    color: white !important;
 }
 
-/* Text input fields */
-.stTextInput input,
-.stNumberInput input,
-.stDateInput input,
-.stTextArea textarea {
-    background-color: #ffffff !important;
-    color: #26332b !important;
-    border: 1px solid #b8cbbd !important;
-    border-radius: 8px !important;
-}
-
-/* Dropdown fields */
-div[data-baseweb="select"] > div {
-    background-color: #ffffff !important;
-    color: #26332b !important;
-    border-color: #b8cbbd !important;
-}
-
-div[data-baseweb="select"] span {
-    color: #26332b !important;
-}
-
-/* Dropdown options */
-div[role="listbox"],
-div[role="option"] {
-    background-color: #ffffff !important;
-    color: #26332b !important;
-}
-
-/* Sidebar */
-section[data-testid="stSidebar"] {
-    background-color: #10452f !important;
-}
-
-section[data-testid="stSidebar"] * {
-    color: #ffffff !important;
-}
-
-/* Sidebar navigation */
-section[data-testid="stSidebar"] label {
-    font-weight: 600 !important;
-}
-
-/* Information messages */
-div[data-testid="stAlert"] {
-    border-radius: 10px;
-}
-
-/* Metric cards */
-div[data-testid="stMetric"] {
-    background-color: #ffffff !important;
-    border: 1px solid #dce9df;
-    padding: 14px;
-    border-radius: 12px;
-}
-
-div[data-testid="stMetric"] label,
-div[data-testid="stMetric"] label p {
-    color: #475569 !important;
-}
-
-div[data-testid="stMetric"] [data-testid="stMetricValue"] {
-    color: #176b45 !important;
-}
-
-/* Data tables */
-div[data-testid="stDataFrame"] {
-    color: #26332b !important;
-}
-
-/* Buttons */
 .stButton > button,
-.stDownloadButton > button,
-button[data-testid="stFormSubmitButton"] {
-    background-color: #176b45 !important;
-    color: #ffffff !important;
-    border: none !important;
-    border-radius: 8px !important;
-    font-weight: 600 !important;
+.stDownloadButton > button {
+    background-color: #596B35 !important;
+    color: white !important;
+    border: 1px solid #596B35 !important;
+    border-radius: 8px;
 }
 
 .stButton > button:hover,
 .stDownloadButton > button:hover {
-    background-color: #10452f !important;
-    color: #ffffff !important;
+    background-color: #702C3B !important;
+    border-color: #702C3B !important;
 }
 
-/* Captions */
-.stApp .stCaption,
-.stApp [data-testid="stCaptionContainer"] {
-    color: #64748b !important;
+div[data-testid="stMetric"] {
+    background-color: white;
+    border: 1px solid #E0E0D5;
+    border-radius: 12px;
+    padding: 16px;
 }
 
-/* Horizontal separators */
-hr {
-    border-color: #dce9df !important;
+div[data-testid="stMetricValue"] {
+    color: #596B35 !important;
+}
+
+div[data-testid="stWidgetLabel"] p,
+.stApp label {
+    color: #171717 !important;
+    font-weight: 600 !important;
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input {
+    background-color: white !important;
+    color: #171717 !important;
+}
+
+div[data-baseweb="select"] > div {
+    background-color: white !important;
+    color: #171717 !important;
 }
 </style>
 """, unsafe_allow_html=True)
